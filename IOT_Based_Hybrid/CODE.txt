@@ -1,0 +1,90 @@
+#include <Adafruit_LiquidCrystal.h>
+Adafruit_LiquidCrystal lcd(0);
+#define PIR1 2
+#define PIR2 3
+#define PIR3 4
+#define BULB1 5
+#define BULB2 6
+#define BULB3 7
+long duration;
+int distance;
+
+void setup()
+{
+ pinMode(PIR1,INPUT);
+ pinMode(PIR2,INPUT);
+ pinMode(PIR3,INPUT);
+ pinMode(BULB1,OUTPUT);
+ pinMode(BULB2,OUTPUT);
+ pinMode(BULB3,OUTPUT);
+
+ 
+ lcd.begin(16,2);
+ lcd.setCursor(0,0);
+ lcd.print("AUTO-STREET LIGHT");
+ lcd.setCursor(0,1);
+ lcd.print("FOR VEHICLE MOTION");
+ delay(5000);
+ lcd.clear();
+
+}
+
+void loop()
+{
+ int pir1=digitalRead(PIR1);
+ int pir2=digitalRead(PIR2);
+ int pir3=digitalRead(PIR3);
+ lcd.setCursor(0,0);
+ lcd.print("P1:");
+ lcd.setCursor(3,0);
+ lcd.print(pir1);
+  
+ lcd.setCursor(5,0);
+ lcd.print("P2:");
+ lcd.setCursor(8,0);
+ lcd.print(pir2);
+  
+ lcd.setCursor(10,0);
+ lcd.print("P3:");
+ lcd.setCursor(13,0);
+ lcd.print(pir3);
+  
+ if(pir1==HIGH)
+   {
+    digitalWrite(BULB1,HIGH);
+    lcd.setCursor(0,1);
+    lcd.print("VEHICLE_AT_1!!!");
+   }
+  
+  if(pir1==LOW)
+   {
+    digitalWrite(BULB1,LOW);
+   }
+  
+  if(pir2==HIGH)
+   {
+    digitalWrite(BULB2,HIGH);
+    lcd.setCursor(0,1);
+    lcd.print("VEHICLE_AT_2!!!");
+   }
+  
+  if(pir2==LOW)
+   {
+    digitalWrite(BULB2,LOW);
+   }
+
+   if(pir3==HIGH)
+   {
+    digitalWrite(BULB3,HIGH);
+    lcd.setCursor(0,1);
+    lcd.print("VEHICLE_AT_3!!!");
+   }
+  
+  if(pir3==LOW)
+   {
+    digitalWrite(BULB3,LOW);
+   }
+
+
+}
+
