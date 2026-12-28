@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "author": "TPMS Project",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-st-nucleo-c031c6",
+      "id": "nucleo",
+      "top": 48.83,
+      "left": -288.98,
+      "attrs": {}
+    },
+    { "type": "board-ssd1306", "id": "oled", "top": 271.94, "left": 19.43, "attrs": {} },
+    {
+      "type": "board-bmp180",
+      "id": "bmp1",
+      "top": 81.96,
+      "left": 37.34,
+      "rotate": 180,
+      "attrs": { "pressure": "42750", "temperature": "25.2" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 176.75,
+      "left": 96,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 215.15,
+      "left": 96,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r3",
+      "top": 243.95,
+      "left": 134.4,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": 140.4,
+      "left": 215,
+      "attrs": { "color": "red", "flip": "1" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": 169.2,
+      "left": 253.8,
+      "attrs": { "color": "limegreen", "flip": "1" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led3",
+      "top": 207.6,
+      "left": 282.6,
+      "attrs": { "color": "blue", "flip": "1" }
+    }
+  ],
+  "connections": [
+    [ "$serialMonitor:TX", "nucleo:PA3", "", [] ],
+    [ "$serialMonitor:RX", "nucleo:PA2", "", [] ],
+    [ "nucleo:D14", "oled:SDA", "green", [] ],
+    [ "nucleo:D15", "oled:SCL", "blue", [] ],
+    [ "nucleo:3V3.1", "oled:VCC", "red", [] ],
+    [ "nucleo:GND.1", "oled:GND", "black", [] ],
+    [ "bmp1:GND", "nucleo:GND.1", "black", [ "h-432", "v96.19" ] ],
+    [ "bmp1:SCL", "nucleo:D15", "green", [ "h0" ] ],
+    [ "bmp1:SDA", "nucleo:D14", "green", [ "h-172.8", "v153.79" ] ],
+    [ "bmp1:VCC", "nucleo:3V3.1", "red", [ "h-412.8", "v240" ] ],
+    [ "nucleo:D7", "r2:1", "green", [ "h74.45", "v-76.8" ] ],
+    [ "nucleo:D4", "r1:1", "green", [ "h84.05", "v-86.4" ] ],
+    [ "nucleo:D2", "r3:1", "green", [ "h55.25", "v-76.8" ] ],
+    [ "r2:2", "led1:A", "green", [ "v0" ] ],
+    [ "r1:2", "led2:A", "green", [ "v0" ] ],
+    [ "r3:2", "led3:A", "green", [ "v0" ] ],
+    [ "led1:C", "led2:C", "green", [ "v9.6", "h28.8" ] ],
+    [ "led2:C", "led3:C", "green", [ "v9.6", "h28.4" ] ],
+    [ "led3:C", "nucleo:GND.9", "green", [ "v-19.2", "h-317.2", "v-28.8" ] ]
+  ],
+  "serialMonitor": { "collapse": false, "display": "always" },
+  "dependencies": {}
+}
