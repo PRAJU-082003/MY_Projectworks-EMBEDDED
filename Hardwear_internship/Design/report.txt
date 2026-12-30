@@ -1,0 +1,11 @@
+Plotted to 'C:\Users\gundm\OneDrive\Documents\PRAJWAL\firrst project\firrst project-backups\BEGEENER\numurose\numurose-F_Cu.gbr'.
+Plotted to 'C:\Users\gundm\OneDrive\Documents\PRAJWAL\firrst project\firrst project-backups\BEGEENER\numurose\numurose-B_Cu.gbr'.
+Plotted to 'C:\Users\gundm\OneDrive\Documents\PRAJWAL\firrst project\firrst project-backups\BEGEENER\numurose\numurose-F_Paste.gbr'.
+Plotted to 'C:\Users\gundm\OneDrive\Documents\PRAJWAL\firrst project\firrst project-backups\BEGEENER\numurose\numurose-B_Paste.gbr'.
+Plotted to 'C:\Users\gundm\OneDrive\Documents\PRAJWAL\firrst project\firrst project-backups\BEGEENER\numurose\numurose-F_Silkscreen.gbr'.
+Plotted to 'C:\Users\gundm\OneDrive\Documents\PRAJWAL\firrst project\firrst project-backups\BEGEENER\numurose\numurose-B_Silkscreen.gbr'.
+Plotted to 'C:\Users\gundm\OneDrive\Documents\PRAJWAL\firrst project\firrst project-backups\BEGEENER\numurose\numurose-F_Mask.gbr'.
+Plotted to 'C:\Users\gundm\OneDrive\Documents\PRAJWAL\firrst project\firrst project-backups\BEGEENER\numurose\numurose-B_Mask.gbr'.
+Plotted to 'C:\Users\gundm\OneDrive\Documents\PRAJWAL\firrst project\firrst project-backups\BEGEENER\numurose\numurose-Edge_Cuts.gbr'.
+Created Gerber job file 'C:\Users\gundm\OneDrive\Documents\PRAJWAL\firrst project\firrst project-backups\BEGEENER\numurose\numurose-job.gbrjob'.
+Info: Done.
